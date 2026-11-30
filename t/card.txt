@@ -97,6 +97,10 @@ body {font-family: ""; background: }
                             <td>Music taste:</td>
                             <td></td>
                         </tr>
+                        <tr>
+                            <td>Birthday cake:</td>
+                            <td></td>
+                        </tr>
                     </tbody>
                 </table>
             </div>
